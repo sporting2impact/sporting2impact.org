@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 
-export type NewsTag = 'Upcoming Event' | 'Event Highlight' | 'New Program' | 'Team' | 'Partnership' | 'Thank You';
+export type NewsTag = 'Upcoming Event' | 'Event Highlight' | 'New Program' | 'Team' | 'Partnership' | 'Thank You' | 'GivingTuesday';
 
 /** A paragraph, a paragraph with a bold opening phrase, or a list of "Term: description" items. */
 export type NewsBlock =
@@ -27,6 +27,27 @@ export class NewsService {
 
   // Newest first. Before posting about a named person or partner, get their OK.
   private posts: NewsPost[] = [
+    {
+      id: 8,
+      slug: 'givingtuesday-2026',
+      date: '2026-11-30',
+      tag: 'GivingTuesday',
+      title: 'This GivingTuesday, help us raise $2,000 for community fitness',
+      summary: 'Tuesday, December 1 is GivingTuesday. Help us raise $2,000 to keep sports and fitness accessible to everyone across Maryland.',
+      body: [
+        "Tuesday, December 1 is GivingTuesday, a global day of giving, and we're hoping you'll join us.",
+        'This year, Sporting2Impact has held 49 community sessions, from Wellness Walks and Zumba to yoga, Pilates, ' +
+          'BollyX and chess, and our first badminton tournaments are coming up this weekend. Our instructors are volunteers, ' +
+          'and our goal is simple: make sports and fitness accessible to everyone across Maryland.',
+        { lead: 'Our goal: $2,000.', text: 'Every donation, large or small, helps us bring more people together through ' +
+          'movement in 2027.' },
+        "Can't give right now? Sharing this post or bringing a friend to one of our events helps too. Thank you!",
+      ],
+      link: { label: 'Donate on GivingTuesday', url: 'https://www.zeffy.com/en-US/donation-form/donate-to-keep-community-healthy' },
+      images: [
+        { src: '/assets/news/2026-givingtuesday.jpg', alt: 'GivingTuesday, December 1: help us raise $2,000 for community fitness. Donate at sporting2impact.org. Sporting2Impact logo.' },
+      ],
+    },
     {
       id: 7,
       slug: 'thanksgiving-thank-you-2026',
