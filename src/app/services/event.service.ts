@@ -62,7 +62,7 @@ export class EventService {
         },
         {
             "id": 61,
-            "title": "Free Zumba Session",
+            "title": "Free Zumba Session by Cindy Cheung",
             "subtitle": "",
             "date": "2026-12-05T12:00",
             "location": "The Hub, Catonsville, Maryland",
