@@ -50,7 +50,7 @@ export class EventService {
 
   private events: EventItem[] = [
        {
-            "id": 61,
+            "id": 62,
             "title": "Adult Badminton Tournament",
             "subtitle": "With Loch Raven Badminton Club",
             "date": "2026-12-06T08:30",
@@ -58,6 +58,16 @@ export class EventService {
             "registrationLink": "https://form.jotform.com/263195784308164",
             "durationMinutes": 660,
             "type": "Badminton",
+            "attendees": null
+        },
+        {
+            "id": 61,
+            "title": "Free Zumba Session",
+            "subtitle": "",
+            "date": "2026-12-05T12:00",
+            "location": "The Hub, Catonsville, Maryland",
+            "registrationLink": "",
+            "type": "Zumba",
             "attendees": null
         },
         {
