@@ -58,7 +58,7 @@ export class EventService {
             "registrationLink": "https://form.jotform.com/263195784308164",
             "durationMinutes": 660,
             "type": "Badminton",
-            "attendees": null
+            "attendees": 24
         },
         {
             "id": 61,
@@ -68,7 +68,7 @@ export class EventService {
             "location": "The Hub, Catonsville, Maryland",
             "registrationLink": "",
             "type": "Zumba",
-            "attendees": null
+            "attendees": 10
         },
         {
             "id": 60,
@@ -79,7 +79,7 @@ export class EventService {
             "registrationLink": "https://form.jotform.com/263135599431159",
             "durationMinutes": 660,
             "type": "Badminton",
-            "attendees": null
+            "attendees": 40
         },
         {
             "id": 59,
@@ -89,7 +89,7 @@ export class EventService {
             "location": "Sparksoft Corporation Office, Columbia, Maryland",
             "registrationLink": "",
             "type": "Zumba",
-            "attendees": null,
+            "attendees": 50,
             "privateFor": "Sparksoft employees"
         },
         {
