@@ -89,7 +89,7 @@ export class EventService {
             "location": "Sparksoft Corporation Office, Columbia, Maryland",
             "registrationLink": "",
             "type": "Zumba",
-            "attendees": 50,
+            "attendees": null,
             "privateFor": "Sparksoft employees"
         },
         {
