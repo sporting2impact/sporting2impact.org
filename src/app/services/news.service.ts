@@ -28,6 +28,22 @@ export class NewsService {
   // Newest first. Before posting about a named person or partner, get their OK.
   private posts: NewsPost[] = [
     {
+      id: 9,
+      slug: 'dec-2-zumba-sparksoft',
+      date: '2026-12-06',
+      tag: 'Event Highlight',
+      title: 'Zumba at Sparksoft: thank you for having us!',
+      summary: 'Sparksoft employees took a break from their workday for a free Zumba session with Sporting2Impact at Sparksoft\'s Innovation Center in Columbia.',
+      body: [
+        'On Tuesday, December 2, Sparksoft employees took a break from their workday for a free Zumba session ' +
+          'at Sparksoft\'s Innovation Center in Columbia, led by our instructor Githanjali Stalin.',
+        'Thank you to Sparksoft for welcoming us and for making wellness part of the workday, and thank you, ' +
+          'Githanjali, for bringing the energy. We had a blast!',
+        'Interested in a session at your workplace? Email us and let\'s get your team moving.',
+      ],
+      link: { label: 'Email us', url: 'mailto:events@sporting2impact.org?subject=Workplace%20session' },
+    },
+    {
       id: 8,
       slug: 'givingtuesday-2026',
       date: '2026-11-30',
