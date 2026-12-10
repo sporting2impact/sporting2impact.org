@@ -28,6 +28,28 @@ export class NewsService {
   // Newest first. Before posting about a named person or partner, get their OK.
   private posts: NewsPost[] = [
     {
+      id: 10,  // id 9 is the Sparksoft recap on its own branch
+      slug: 'badminton-tournaments-recap-2026',
+      date: '2026-12-09',
+      tag: 'Event Highlight',
+      title: 'Our first badminton tournaments: a weekend of great games with Loch Raven Badminton Club',
+      summary: 'Sporting2Impact and Loch Raven Badminton Club hosted our first Junior and Adult badminton tournaments in Parkville on December 5 and 6.',
+      body: [
+        'On December 5 and 6, Sporting2Impact and Loch Raven Badminton Club (LRBC) hosted our first badminton tournaments ' +
+          'at NERCC in Parkville: a Junior Tournament on Saturday and an Adult Friendly Tournament on Sunday.',
+        { lead: 'A special thank you to Suchay,', text: 'who built the tournament software we used and generously let us use it ' +
+          'at no cost. It handled everything from seeding and match scheduling to live scores and court assignments, and its ' +
+          'public website let players and families follow the action in near real time. His experience from tournaments such ' +
+          'as the Red Cross charity tournament and the Howard County tournament helped the whole weekend run smoothly.' },
+        'Thank you to Loch Raven Badminton Club for partnering with us, and congratulations to every player, junior and adult, ' +
+          'who stepped on the court! 🏸',
+      ],
+      link: { label: 'See upcoming events', url: '/events' },
+      images: [
+        { src: '/assets/news/badminton-lrbc-sporting2impact.jpg', alt: 'Loch Raven Badminton Club and Sporting2Impact logos side by side', logo: true },
+      ],
+    },
+    {
       id: 8,
       slug: 'givingtuesday-2026',
       date: '2026-11-30',
