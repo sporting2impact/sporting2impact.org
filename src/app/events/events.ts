@@ -1,5 +1,6 @@
 import { Component, HostListener, OnDestroy, OnInit } from '@angular/core';
 import { NgFor, NgIf, DatePipe, TitleCasePipe } from '@angular/common';
+import { RouterLink } from '@angular/router';
 import {
   eventDurationMinutes,
   EVENT_TIME_ZONE,
@@ -12,7 +13,7 @@ import { eventIsoTimes, eventsStructuredData } from './event-structured-data';
 
 @Component({
   selector: 'app-events',
-  imports: [NgFor, NgIf, DatePipe, TitleCasePipe],
+  imports: [NgFor, NgIf, DatePipe, TitleCasePipe, RouterLink],
   templateUrl: './events.html',
   styleUrl: './events.css',
   standalone: true,

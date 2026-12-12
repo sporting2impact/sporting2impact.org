@@ -8,9 +8,10 @@ export interface EventItem {
   registrationLink: string;
   location: string;
   type: string;
-  attendees: number | null;  // actual turnout (registrations + walk-ins), filled in after the event
+  attendees: number | null;  // actual turnout (registrations + walk-ins), filled in after the event; never shown for privateFor events
   privateFor?: string;  // set for closed sessions, e.g. "Sparksoft employees"; hides the walk-in label and keeps the event out of Google event listings
   durationMinutes?: number;  // for events longer than an hour (e.g. tournaments); used for "Add to calendar" and Google listings
+  newsSlug?: string;  // slug of a news post with full details; shows a "More details" link on the event card
 }
 
 /** How long an event runs, in minutes (default one hour). */
@@ -58,7 +59,8 @@ export class EventService {
             "registrationLink": "",
             "durationMinutes": 60,
             "type": "Chess",
-            "attendees": null
+            "attendees": null,
+            "newsSlug": "friendly-chess-tournament-dec-12"
         },
         {
             "id": 62,
@@ -100,7 +102,7 @@ export class EventService {
             "location": "Sparksoft Corporation Office, Columbia, Maryland",
             "registrationLink": "",
             "type": "Zumba",
-            "attendees": 50,
+            "attendees": null,
             "privateFor": "Sparksoft employees"
         },
         {
@@ -697,7 +699,8 @@ export class EventService {
    */
   getImpactStats(now = new Date()) {
     const held = this.events.filter(e => new Date(e.date) <= now);
-    const counted = held.filter(e => e.attendees !== null);
+    // Attendance for private/corporate sessions is never published, not even in totals.
+    const counted = held.filter(e => e.attendees !== null && !e.privateFor);
     // "Walk"/"walking", "Zumba"/"zumba" etc. are the same activity.
     const activity = (type: string) => {
       const t = type.trim().toLowerCase();

@@ -61,6 +61,10 @@
             </div>
           </div>
 
+          <a *ngIf="event.newsSlug" routerLink="/news" [fragment]="event.newsSlug" class="details-link">
+            More details
+          </a>
+
           <span *ngIf="event.privateFor" class="walkin-label">
             Private session for {{ event.privateFor }}
           </span>
@@ -115,7 +119,8 @@
           <td data-label="Event">{{ event.title }}</td>
           <td data-label="Date">{{ event.date | date:'MMM dd, yyyy' }}</td>
           <td data-label="Location">{{ event.location }}</td>
-          <td data-label="Attendees">{{ event.attendees ?? '—' }}</td>
+          <!-- Attendance for private/corporate sessions is never shown -->
+          <td data-label="Attendees">{{ event.privateFor ? '—' : (event.attendees ?? '—') }}</td>
         </tr>
       </tbody>
     </table>
