@@ -135,6 +135,23 @@
   font-weight: 600;
 }
 
+/* Link to the event's news post */
+.details-link {
+  padding: 0.45rem 0.9rem;
+  background: white;
+  border-radius: 999px;
+  color: #0a3a58;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.15s ease;
+}
+
+.details-link:hover {
+  transform: translateY(-2px);
+}
+
 /* Add to calendar */
 .calendar-btn {
   display: inline-flex;
