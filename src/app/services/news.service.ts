@@ -28,6 +28,23 @@ export class NewsService {
   // Newest first. Before posting about a named person or partner, get their OK.
   private posts: NewsPost[] = [
     {
+      id: 12,
+      slug: 'chess-tournament-recap-dec-12',
+      date: '2026-12-12',
+      tag: 'Event Highlight',
+      title: 'Friendly Chess Tournament: 32 young players, plenty of great games',
+      summary: '32 elementary, middle and high school students competed in our Friendly Blitz Chess Tournament at Miller Branch Library in Ellicott City on December 12.',
+      body: [
+        'On Saturday, December 12, 32 elementary, middle and high school students took part in our Friendly Chess Tournament ' +
+          'at Miller Branch Library in Ellicott City. Players competed in 5+0 blitz games across three sections, with medals and ' +
+          'trophies awarded.',
+        'Congratulations to every player who sat down at the board, and thank you to the parents and families who came out to ' +
+          'support them. We loved seeing so much focus and sportsmanship in the room! ♟️',
+        'Stay tuned for our next chess event.',
+      ],
+      link: { label: 'See upcoming events', url: '/events' },
+    },
+    {
       id: 11,
       slug: 'friendly-chess-tournament-dec-12',
       date: '2026-12-12',
