@@ -28,6 +28,25 @@ export class NewsService {
   // Newest first. Before posting about a named person or partner, get their OK.
   private posts: NewsPost[] = [
     {
+      id: 11,
+      slug: 'friendly-chess-tournament-dec-12',
+      date: '2026-12-12',
+      tag: 'Upcoming Event',
+      title: 'Friendly Chess Tournament today: walk in, play, and win medals and trophies!',
+      summary: 'Join our Friendly Chess Tournament today, December 12, at 3:30 PM at Miller Branch Library in Ellicott City. No registration fee, just walk in and play.',
+      body: [
+        'Come play chess with us this afternoon! Our Friendly Chess Tournament (non USCF rated) is on Saturday, December 12, ' +
+          'from 3:30 to 4:30 PM in the Patapsco/Avalon Room at Miller Branch Library in Ellicott City.',
+        { list: [
+          { term: 'No registration fee', text: 'just walk in and play.' },
+          { term: 'Two groups', text: 'kids (15 and under) and adults.' },
+          { term: 'Prizes', text: 'medals and trophies to win!' },
+        ] },
+        'All skill levels are welcome. Bring a friend and come make some moves! ♟️',
+      ],
+      link: { label: 'See event details', url: '/events' },
+    },
+    {
       id: 10,
       slug: 'badminton-tournaments-recap-2026',
       date: '2026-12-09',
