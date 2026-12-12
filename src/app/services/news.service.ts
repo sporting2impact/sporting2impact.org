@@ -28,6 +28,42 @@ export class NewsService {
   // Newest first. Before posting about a named person or partner, get their OK.
   private posts: NewsPost[] = [
     {
+      id: 11,
+      slug: 'friendly-chess-tournament-dec-12',
+      date: '2026-12-12',
+      tag: 'Upcoming Event',
+      title: "Friendly Chess Tournament: Saturday, December 12 at Miller Branch Library",
+      summary: "Sporting2Impact will host a non USCF rated 5+0 blitz chess tournament for elementary, middle and high school students on Saturday, December 12, at 3:30 PM at Miller Branch Library in Ellicott City. There is no entry fee.",
+      body: [
+        "Sporting2Impact will host a Friendly Chess Tournament on Saturday, December 12, 2026, in the Patapsco/Avalon Room " +
+          "at Miller Branch Library, Ellicott City, MD. Elementary, middle and high school students of all skill levels are invited to compete.",
+        { lead: "Tournament details", text: "" },
+        { list: [
+          { term: "Start time", text: "3:30 PM." },
+          { term: "Sections", text: "Elementary School, Middle School and High School." },
+          { term: "Time control", text: "5+0 blitz (5 minutes per player for the entire game, no increment)." },
+          { term: "Rating", text: "Non USCF rated." },
+          { term: "Entry fee", text: "None. Registration is walk-in, on site." },
+          { term: "Awards", text: "Medals and trophies." },
+          { term: "Equipment", text: "Players must bring a chess clock or a phone with a chess clock app." },
+        ] },
+        { lead: "Fair play rules", text: "" },
+        { list: [
+          { term: "Touch-move", text: "A player who touches a piece must move it." },
+          { term: "Clock", text: "Players must move and press the clock with the same hand." },
+          { term: "Outside assistance", text: "Chess engines, apps, books and advice from others are not permitted during a game. " +
+            "Phones may be used only as a clock." },
+          { term: "Sportsmanship", text: "Players shake hands before and after each game and keep noise to a minimum in the playing area." },
+          { term: "Disputes", text: "Stop the clock and call the tournament director. The director's decision is final." },
+        ] },
+        "Questions may be sent to events@sporting2impact.org. We look forward to seeing you at the board! ♟️",
+      ],
+      link: { label: "See event details", url: "/events" },
+      images: [
+        { src: "/assets/news/2026-12-12-chess-tournament-flyer.jpg", alt: "Flyer for the Sporting2Impact Friendly Chess Tournament on Saturday, December 12, 2026, at 3:30 PM at Miller Branch Library, Ellicott City" },
+      ],
+    },
+    {
       id: 10,
       slug: 'badminton-tournaments-recap-2026',
       date: '2026-12-09',

@@ -50,6 +50,17 @@ export class EventService {
 
   private events: EventItem[] = [
        {
+            "id": 63,
+            "title": "Friendly Chess Tournament (Blitz)",
+            "subtitle": "Non USCF Rated",
+            "date": "2026-12-12T15:30",
+            "location": "Patapsco/Avalon Room, Miller Branch Library, Ellicott City, MD",
+            "registrationLink": "",
+            "durationMinutes": 60,
+            "type": "Chess",
+            "attendees": null
+        },
+        {
             "id": 62,
             "title": "Adult Badminton Tournament",
             "subtitle": "With Loch Raven Badminton Club",
