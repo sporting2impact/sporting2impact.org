@@ -51,6 +51,17 @@ export class EventService {
 
   private events: EventItem[] = [
        {
+            "id": 66,
+            "title": "Chess with Suchay",
+            "subtitle": "",
+            "date": "2026-12-29T18:00",
+            "location": "Avalon Room, Miller Branch Library, Ellicott City, MD",
+            "registrationLink": "",
+            "durationMinutes": 60,
+            "type": "Chess",
+            "attendees": null
+        },
+        {
             "id": 65,
             "title": "Free Pilates Session",
             "subtitle": "",
@@ -59,7 +70,7 @@ export class EventService {
             "registrationLink": "",
             "durationMinutes": 45,
             "type": "Pilates",
-            "attendees": null
+            "attendees": 19
         },
         {
             "id": 64,
@@ -70,7 +81,7 @@ export class EventService {
             "registrationLink": "",
             "durationMinutes": 60,
             "type": "Chess",
-            "attendees": null
+            "attendees": 36
         },
         {
             "id": 63,
