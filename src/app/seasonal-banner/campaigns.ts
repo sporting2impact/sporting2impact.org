@@ -8,7 +8,7 @@
 
 export const DONATE_URL = 'https://www.zeffy.com/en-US/donation-form/donate-to-keep-community-healthy';
 
-export type BannerTheme = 'autumn' | 'giving' | 'patriotic' | 'remembrance' | 'celebrate' | 'health' | 'heart';
+export type BannerTheme = 'autumn' | 'giving' | 'holiday' | 'patriotic' | 'remembrance' | 'celebrate' | 'health' | 'heart';
 
 export interface BannerContent {
   theme: BannerTheme;
@@ -52,6 +52,17 @@ export const CAMPAIGNS: Campaign[] = [
     message:
       'This GivingTuesday, December 1, help us raise **$2,000** to keep community fitness ' +
       'accessible to everyone across Maryland.',
+    link: { label: 'Donate now', url: DONATE_URL },
+  },
+  {
+    id: 'year-end-2026',
+    start: '2026-12-25',  // Christmas Day
+    end: '2026-12-31',    // last day for a 2026 tax-deductible gift; the New Year banner takes over Jan 1
+    theme: 'holiday',
+    icon: '🎄',
+    message:
+      '🔔 Happy Holidays and Merry Christmas! 🎁 Give the gift of fitness with a ' +
+      '**tax-deductible** year-end gift by **December 31**. ❄️',
     link: { label: 'Donate now', url: DONATE_URL },
   },
 ];

@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 
-export type NewsTag = 'Upcoming Event' | 'Event Highlight' | 'New Program' | 'Team' | 'Partnership' | 'Thank You' | 'GivingTuesday';
+export type NewsTag = 'Upcoming Event' | 'Event Highlight' | 'New Program' | 'Team' | 'Partnership' | 'Thank You' | 'GivingTuesday' | 'Holidays';
 
 /** A paragraph, a paragraph with a bold opening phrase, or a list of "Term: description" items. */
 export type NewsBlock =
@@ -27,6 +27,29 @@ export class NewsService {
 
   // Newest first. Before posting about a named person or partner, get their OK.
   private posts: NewsPost[] = [
+    {
+      id: 13,
+      slug: 'happy-holidays-year-end-2026',
+      date: '2026-12-25',
+      tag: 'Holidays',
+      title: 'Happy Holidays and Merry Christmas from Sporting2Impact! 🎄',
+      summary: 'Thank you for a wonderful 2026. Give the gift of fitness with a tax-deductible year-end gift by December 31.',
+      body: [
+        'Happy Holidays and Merry Christmas from all of us at Sporting2Impact! 🔔❄️',
+        'Thank you for walking, dancing, stretching and playing with us this year. In 2026 we held 56 community events, ' +
+          'from Wellness Walks, Zumba, Pilates and yoga to chess, BollyX and our first badminton tournaments, all led by ' +
+          'volunteer instructors who make sports and fitness accessible to everyone across Maryland.',
+        { lead: 'Give the gift of fitness. 🎁', text: 'A year-end gift helps us bring more people together through movement ' +
+          'in 2027. Sporting2Impact is a 501(c)(3) nonprofit (EIN 33-4148206), so your donation is tax-deductible to the ' +
+          'extent allowed by law. Give by December 31 for it to count toward your 2026 taxes.' },
+        "Can't give right now? Sharing this post or bringing a friend to one of our events helps too. " +
+          'Wishing you and your loved ones a joyful holiday season and a healthy New Year!',
+      ],
+      link: { label: 'Donate before December 31', url: 'https://www.zeffy.com/en-US/donation-form/donate-to-keep-community-healthy' },
+      images: [
+        { src: '/assets/news/2026-holidays-year-end.jpg', alt: 'Happy Holidays and Merry Christmas from Sporting2Impact: give the gift of fitness with a tax-deductible gift by December 31. Sporting2Impact logo with a bell and a gift.' },
+      ],
+    },
     {
       id: 12,
       slug: 'chess-tournament-recap-dec-12',

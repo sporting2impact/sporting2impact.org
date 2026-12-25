@@ -29,8 +29,15 @@ describe('Seasonal banners', () => {
     expect(at('2026-12-02T05:00:00Z')).toBe('none');                // Dec 2
   });
 
+  it('runs the 2026 holiday year-end appeal from Christmas through Dec 31, then New Year', () => {
+    expect(on('2026-12-24')).toBe('none');
+    expect(on('2026-12-25')).toBe('year-end-2026');
+    expect(on('2026-12-31')).toBe('year-end-2026');
+    expect(on('2027-01-01')).toBe('new-year');
+  });
+
   it('shows yearly holidays in later years without any changes', () => {
-    expect(on('2026-12-30')).toBe('new-year');           // 2027 New Year, from late December
+    expect(on('2027-12-30')).toBe('new-year');           // 2028 New Year, from late December
     expect(on('2027-01-18')).toBe('mlk-day');
     expect(on('2027-05-31')).toBe('memorial-day');
     expect(on('2027-07-04')).toBe('independence-day');
