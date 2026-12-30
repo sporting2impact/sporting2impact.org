@@ -36,7 +36,7 @@ export class NewsService {
       summary: 'Thank you for a wonderful 2026. Give the gift of fitness with a tax-deductible year-end gift by December 31.',
       body: [
         'Happy Holidays and Merry Christmas from all of us at Sporting2Impact! 🔔❄️',
-        'Thank you for walking, dancing, stretching and playing with us this year. In 2026 we held 56 community events, ' +
+        'Thank you for walking, dancing, stretching and playing with us this year. In 2026 we held 57 community events, ' +
           'from Wellness Walks, Zumba, Pilates and yoga to chess, BollyX and our first badminton tournaments, all led by ' +
           'volunteer instructors who make sports and fitness accessible to everyone across Maryland.',
         { lead: 'Give the gift of fitness. 🎁', text: 'A year-end gift helps us bring more people together through movement ' +
