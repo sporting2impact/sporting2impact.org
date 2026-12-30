@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 
-export type NewsTag = 'Upcoming Event' | 'Event Highlight' | 'New Program' | 'Team' | 'Partnership' | 'Thank You' | 'GivingTuesday' | 'Holidays';
+export type NewsTag = 'Upcoming Event' | 'Event Highlight' | 'New Program' | 'Team' | 'Partnership' | 'Thank You' | 'GivingTuesday' | 'Holidays' | 'Volunteer';
 
 /** A paragraph, a paragraph with a bold opening phrase, or a list of "Term: description" items. */
 export type NewsBlock =
@@ -27,6 +27,31 @@ export class NewsService {
 
   // Newest first. Before posting about a named person or partner, get their OK.
   private posts: NewsPost[] = [
+    {
+      id: 14,
+      slug: 'join-youth-advisor-board',
+      date: '2026-12-30',
+      tag: 'Volunteer',
+      title: 'High school students: join our Youth Advisor Board',
+      summary: 'Love social media and community events? We\'re looking for a Maryland high school student to help share our events and shape what we do next.',
+      body: [
+        'Many neighbors would come to a free class or walk if they knew about it. We\'re looking for a Maryland high school ' +
+          'student to join our Youth Advisor Board and help them find us.',
+        { lead: 'What you\'ll do:', text: 'create posts for upcoming events, share recaps, suggest ways to reach more students ' +
+          'and families, join board meetings, and help at events when you can. An adult on our team reviews posts before they go live.' },
+        { list: [
+          { term: 'Who', text: 'Current high school students in Maryland. No experience needed.' },
+          { term: 'Time', text: '2 to 4 hours a week, flexible around school, for at least one year.' },
+          { term: 'Where', text: 'Remote, with optional in-person events in and around Ellicott City.' },
+          { term: 'What you\'ll gain', text: 'Volunteer service hours, experience in social media and event planning, and a voice in how we grow.' },
+        ] },
+        { lead: 'How to apply:', text: 'email events@sporting2impact.org with the subject "Youth Advisor Board". Tell us your first ' +
+          'name, school and grade, why you\'d like to join, and one idea for helping more people hear about our events. If you\'re ' +
+          'under 18, please copy a parent or guardian; we\'ll need their permission before you start.' },
+        'This is an unpaid volunteer role. Know a student who would be a great fit? Please share this post!',
+      ],
+      link: { label: 'See the full listing on Idealist', url: 'https://www.idealist.org/en/volunteer-opportunity/d6c0512de46f4206b9db961d83b75eb3' },
+    },
     {
       id: 13,
       slug: 'happy-holidays-year-end-2026',
