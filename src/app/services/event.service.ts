@@ -59,7 +59,7 @@ export class EventService {
             "registrationLink": "",
             "durationMinutes": 60,
             "type": "Chess",
-            "attendees": null
+            "attendees": 17
         },
         {
             "id": 65,
