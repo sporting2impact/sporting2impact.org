@@ -28,16 +28,53 @@ export class NewsService {
   // Newest first. Before posting about a named person or partner, get their OK.
   private posts: NewsPost[] = [
     {
+      id: 16,
+      slug: 'new-programs-2027',
+      date: '2026-12-31',
+      tag: 'New Program',
+      title: 'New in 2027: Pickleball, Cricket, Throwball and Soccer',
+      summary: 'We\'re expanding our programs in 2027 with four new sports. Tell us if you\'d like to play, coach or volunteer.',
+      body: [
+        'We\'re expanding our programs in 2027! These sports are joining our lineup:',
+        { list: [
+          { term: 'Pickleball', text: 'an easy-to-learn paddle sport that players of different ages can enjoy together.' },
+          { term: 'Cricket', text: 'a bat-and-ball team game loved around the world.' },
+          { term: 'Throwball', text: 'a fast-paced team net game, similar to volleyball, where the ball is caught and thrown over the net.' },
+          { term: 'Soccer', text: 'friendly, inclusive games for building skills and teamwork.' },
+        ] },
+        'Mixed Fitness, which we announced in November, is on the way too. Dates and locations will be posted on our Events page as sessions are scheduled.',
+        { lead: 'Want to help us get started?', text: 'We\'d love to hear from players, coaches, volunteers and anyone who knows a good ' +
+          'court or field. Email events@sporting2impact.org and tell us which sport interests you.' },
+      ],
+      link: { label: 'Email us about 2027 programs', url: 'mailto:events@sporting2impact.org?subject=2027%20programs' },
+    },
+    {
+      id: 15,
+      slug: 'welcome-hansini-antham',
+      date: '2026-12-31',
+      tag: 'Team',
+      title: 'Welcome Hansini Antham to our Youth Advisor Board!',
+      summary: 'Hansini joins our Youth Advisor Board as Assistant Social Media Coordinator, helping more neighbors hear about our events.',
+      body: [
+        'Please join us in welcoming Hansini Antham, the newest member of our Youth Advisor Board! She answered our call for student volunteers.',
+        'As Assistant Social Media Coordinator, Hansini will help share our upcoming events and updates online, so more ' +
+          'people across our community can find a class, a walk or a game to join.',
+        'Our Youth Advisor Board gives students a voice in how Sporting2Impact grows. Welcome to the team, Hansini!',
+      ],
+      link: { label: 'Meet our team', url: '/team' },
+    },
+    {
       id: 14,
       slug: 'join-youth-advisor-board',
       date: '2026-12-30',
       tag: 'Volunteer',
-      title: 'High school students: join our Youth Advisor Board',
-      summary: 'Love social media and community events? We\'re looking for a Maryland high school student to help share our events and shape what we do next.',
+      title: 'Youth Advisor Board volunteer role (now filled)',
+      summary: 'This role has been filled. Thank you to everyone who shared it! You can still volunteer with us in other ways.',
       body: [
-        'Many neighbors would come to a free class or walk if they knew about it. We\'re looking for a Maryland high school ' +
+        { lead: 'Update, December 31:', text: 'this role has been filled, and we\'re no longer taking applications. Thank you to everyone who shared it!' },
+        'Many neighbors would come to a free class or walk if they knew about it. We looked for a Maryland high school ' +
           'student to join our Youth Advisor Board and help them find us.',
-        { lead: 'What you\'ll do:', text: 'create posts for upcoming events, share recaps, suggest ways to reach more students ' +
+        { lead: 'What the role involves:', text: 'create posts for upcoming events, share recaps, suggest ways to reach more students ' +
           'and families, join board meetings, and help at events when you can. An adult on our team reviews posts before they go live.' },
         { list: [
           { term: 'Who', text: 'Current high school students in Maryland. No experience needed.' },
@@ -45,12 +82,9 @@ export class NewsService {
           { term: 'Where', text: 'Remote, with optional in-person events in and around Ellicott City.' },
           { term: 'What you\'ll gain', text: 'Volunteer service hours, experience in social media and event planning, and a voice in how we grow.' },
         ] },
-        { lead: 'How to apply:', text: 'email events@sporting2impact.org with the subject "Youth Advisor Board". Tell us your first ' +
-          'name, school and grade, why you\'d like to join, and one idea for helping more people hear about our events. If you\'re ' +
-          'under 18, please copy a parent or guardian; we\'ll need their permission before you start.' },
-        'This is an unpaid volunteer role. Know a student who would be a great fit? Please share this post!',
+        'Want to help in another way? See our Join Us page for more ways to volunteer.',
       ],
-      link: { label: 'See the full listing on Idealist', url: 'https://www.idealist.org/en/volunteer-opportunity/d6c0512de46f4206b9db961d83b75eb3' },
+      link: { label: 'See ways to volunteer', url: '/joinus' },
     },
     {
       id: 13,
