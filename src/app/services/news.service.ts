@@ -28,6 +28,27 @@ export class NewsService {
   // Newest first. Before posting about a named person or partner, get their OK.
   private posts: NewsPost[] = [
     {
+      id: 16,
+      slug: 'new-programs-2027',
+      date: '2026-12-31',
+      tag: 'New Program',
+      title: 'New in 2027: Pickleball, Cricket, Throwball and Soccer',
+      summary: 'We\'re expanding our programs in 2027 with four new sports. Tell us if you\'d like to play, coach or volunteer.',
+      body: [
+        'We\'re expanding our programs in 2027! These sports are joining our lineup:',
+        { list: [
+          { term: 'Pickleball', text: 'an easy-to-learn paddle sport that players of different ages can enjoy together.' },
+          { term: 'Cricket', text: 'a bat-and-ball team game loved around the world.' },
+          { term: 'Throwball', text: 'a fast-paced team net game, similar to volleyball, where the ball is caught and thrown over the net.' },
+          { term: 'Soccer', text: 'friendly, inclusive games for building skills and teamwork.' },
+        ] },
+        'Mixed Fitness, which we announced in November, is on the way too. Dates and locations will be posted on our Events page as sessions are scheduled.',
+        { lead: 'Want to help us get started?', text: 'We\'d love to hear from players, coaches, volunteers and anyone who knows a good ' +
+          'court or field. Email events@sporting2impact.org and tell us which sport interests you.' },
+      ],
+      link: { label: 'Email us about 2027 programs', url: 'mailto:events@sporting2impact.org?subject=2027%20programs' },
+    },
+    {
       id: 15,
       slug: 'welcome-hansini-antham',
       date: '2026-12-31',
