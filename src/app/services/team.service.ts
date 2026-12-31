@@ -72,6 +72,14 @@ export class TeamService {
       image: "assets/team/member.png",
       role: "Social Media Coordinator"
     },
+    {
+      name: "Hansini Antham",
+      school: "Mt. Hebron High School",
+      grade: "Freshman",
+      duration: "2026-Current",
+      image: "assets/team/member.png",
+      role: "Asst. Social Media Coordinator"
+    },
   ];
 
   getFounders() {
